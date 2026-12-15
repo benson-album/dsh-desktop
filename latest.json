@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "version": "0.3.0-rc.1",
-  "tag": "dsh-v0.3.0-rc.1",
-  "publishedAt": "2026-12-12T19:31:44Z",
+  "version": "0.3.0-rc.2",
+  "tag": "dsh-v0.3.0-rc.2",
+  "publishedAt": "2026-12-14T20:43:31Z",
   "assets": [
     {
-      "name": "DeepSeek-Harness-0.3.0-rc.1-linux-x64.tar.gz",
-      "url": "https://github.com/benson-album/dsh-desktop/releases/download/dsh-v0.3.0-rc.1/DeepSeek-Harness-0.3.0-rc.1-linux-x64.tar.gz",
-      "sha256": "e7dad5caf3b24c56f5363ec8bcef9c539307a41ab09e872464eb4f306b463e30",
-      "size": 1030529625,
+      "name": "DeepSeek-Harness-0.3.0-rc.2-linux-x64.tar.gz",
+      "url": "https://github.com/benson-album/dsh-desktop/releases/download/dsh-v0.3.0-rc.2/DeepSeek-Harness-0.3.0-rc.2-linux-x64.tar.gz",
+      "sha256": "8639e571098f6f5640ebd43cf496fa113f4629951e3d3443c35c6a0eefcf01ad",
+      "size": 1032969443,
       "os": "linux",
       "arch": "x64"
     }
